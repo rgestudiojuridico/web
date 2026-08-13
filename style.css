@@ -55,18 +55,18 @@ body {
     padding-top: 160px;
 }
 
-.presentation h1 {
-    font-size: 2.1rem;
+.presentation h2 {
+    font-size: 1.5rem;
     font-weight: 300;
-    letter-spacing: 4px;
     margin-bottom: 12px;
+    letter-spacing: 5px;
 }
 
 .subtitle {
     color: #6fa8b0;
-    font-size: 1.2rem;
+    font-size: 1rem;
     font-weight: bold;
-    letter-spacing: 10px;
+    letter-spacing: 5px;
     margin-left: 10px;
 }
 
