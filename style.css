@@ -34,8 +34,8 @@ body {
     left: 50%;
     bottom: -120px;
     transform: translateX(-50%);
-    width: 300px;
-    height: 300px;
+    width: 250px;
+    height: 250px;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -43,7 +43,7 @@ body {
 }
 
 .logo {
-    width: 100%;
+    width: 90%;
     height: auto;
 }
 
@@ -52,7 +52,7 @@ body {
 /* -------------------- */
 
 .presentation {
-    padding-top: 160px;
+    padding-top: 140px;
 }
 
 .presentation h2 {
@@ -66,7 +66,7 @@ body {
     color: #6fa8b0;
     font-size: 1rem;
     font-weight: bold;
-    letter-spacing: 5px;
+    letter-spacing: 0px;
     margin-left: 10px;
 }
 
