@@ -20,7 +20,7 @@ body {
 /* -------------------- */
 
 .hero {
-    height: 250px;
+    height: 150px;
     background-color: #6fa8b0;
     position: relative;
 }
@@ -76,9 +76,8 @@ body {
     padding: 18px 45px;
     background-color: #6fa8b0;
     color: #f3f0ea;
-    font-size: 1.2rem;
+    font-size: 1rem;
     font-weight: bold;
-    letter-spacing: 2px;
     margin-left: 8px;
 }
 
