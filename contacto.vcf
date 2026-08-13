@@ -1,13 +1,8 @@
 BEGIN:VCARD
 VERSION:3.0
-FN:Rodríguez - Giuliani
+N:Rodríguez - Giuliani;;;;
 ORG:Estudio Jurídico
 TEL;TYPE=CELL,WORK:+5492236678474
-EMAIL;TYPE=WORK:rg.abogados.salud@gmail.com
-NOTE:Profesionales:
-\nAna Paula Rodríguez - Abogada
-\nMatrícula: T. IX F. 74 C.A.D. - T. 704 F. 346 C.F.A.M.d.P.
-\n
-\nAlejandro Daniel Giuliani - Abogado
-\nMatrícula: T. XVII F. 308 C.A.M.d.P. - T.703 F. 980 C.F.A.M.d.P.
+EMAIL:rg.abogados.salud@gmail.com
+NOTE:Profesionales:\nAna Paula Rodríguez - Abogada\nMatrícula: T. IX F. 74 C.A.D. - T. 704 F. 346 C.F.A.M.d.P.\n\nAlejandro Daniel Giuliani - Abogado\nMatrícula: T. XVII F. 308 C.A.M.d.P. - T.703 F. 980 C.F.A.M.d.P.
 END:VCARD
